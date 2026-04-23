@@ -334,6 +334,6 @@ curl --request POST \
 --header 'X-Api-Key: <API_KEY>'
 ```
 
-> Since we're using LocalStack to simulate AWS locally, API key validation is not enforced, so passing the `x-api-key` header **is not required**.
+> Since we're using MiniStack to simulate AWS locally, API key validation is not enforced, so passing the `x-api-key` header **is not required**.
 
 ![alt text](image.png)
